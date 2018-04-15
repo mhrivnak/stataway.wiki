@@ -2,7 +2,7 @@
 
 ## Binary
 
-Build a binary and put in at /usr/local/bin/stataway
+Build a binary and put in at `/usr/local/bin/stataway`
 
 ## systemd
 
